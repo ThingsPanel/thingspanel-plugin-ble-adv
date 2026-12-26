@@ -1,0 +1,13 @@
+{
+  "package": "bleak",
+  "version": "0.22.3",
+  "wheel": "bleak-0.22.3-py3-none-any.whl",
+  "wheel_sha256": "1e62a9f5e0c184826e6c906e341d8aca53793e4596eeaf4e0b191e7aca5c461c",
+  "license_files": [
+    {
+      "wheel_path": "bleak-0.22.3.dist-info/LICENSE",
+      "sha256": "c4029a2b63b3824ab68be841f414addbdde20cb79cdbe272fa80c0b2abe65374"
+    }
+  ],
+  "scope": "wheel only, no Bluetooth/BlueZ/DBus execution; platform-specific transitive dependencies not acquired"
+}
