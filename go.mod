@@ -1,4 +1,4 @@
-module github.com/ThingsPanel/thingspanel-connector-kit/connectors/ble-adv
+module github.com/ThingsPanel/thingspanel-plugin-ble-adv
 
 go 1.22
 
