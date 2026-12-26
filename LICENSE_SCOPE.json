@@ -1,0 +1,86 @@
+{
+  "first_party_license": "Apache-2.0",
+  "official_license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+  "first_party_files": [
+    {
+      "path": ".dockerignore",
+      "sha256": "61f727586573606c417604e0821906b342e1dc9e50292cbd68bd87fe28386c0e"
+    },
+    {
+      "path": "Dockerfile",
+      "sha256": "ac82334257e74340d9a169e04d8397f81f8e57c6ff42f5c3b3dfea83d5c35828"
+    },
+    {
+      "path": "bleak_bridge.py",
+      "sha256": "de1f67d9e30311100e9ace87f82cf3e74bec185fbb7c5a562abce6ce8ab6fe94"
+    },
+    {
+      "path": "bleak_transport.go",
+      "sha256": "d1aa268c2145f924580fc85088d68f402020eb0830b5b451a5203b3f3f928711"
+    },
+    {
+      "path": "device-connector.yaml",
+      "sha256": "cb3fd41fa6315af9cb844a2e9fc77d7078aa5d4e1879abd9000353037b296a69"
+    },
+    {
+      "path": "driver.go",
+      "sha256": "6a8601add7b9acdaef27683fd2328929d82fbf49e37de69ebe3e26c2d9481974"
+    },
+    {
+      "path": "driver_test.go",
+      "sha256": "e04062175981c9af3025ab6c354853ff85cc29d1061fc198a216ecdaebdbb4a8"
+    },
+    {
+      "path": "fleetlab_transport.go",
+      "sha256": "7fe1222ce7d4fdce3ab302a834a7edeec53c35871f9a5c4b996d7aa01fb24cd5"
+    },
+    {
+      "path": "forms.go",
+      "sha256": "63f38ed0f0707df30e27ba75f4386d54a28b6484763b0c8c22f11ec68cb38e21"
+    },
+    {
+      "path": "go.mod",
+      "sha256": "0c812c85f85c216f99618d1bf0bc0d2329376c218ef9899377745487c890a454"
+    },
+    {
+      "path": "go.sum",
+      "sha256": "f81b870d0892f8876d749c79e0253d209d79a4ba4bb64159f2fc50548de35ae2"
+    },
+    {
+      "path": "live/sim.py",
+      "sha256": "df9279101fcd49251fe54ca36bc65ba5f419c31b98bef07d4a7b10503fb26ba2"
+    },
+    {
+      "path": "live_lab_test.go",
+      "sha256": "8792e8612af2e825c7c7e78f9453e888ed96d313c8f20cac3f0d63ab7a38d5f3"
+    },
+    {
+      "path": "main.go",
+      "sha256": "1e41addf2ed93210468ead1bca2ecc21aa91193581ee07d2be24cc70ede9a677"
+    },
+    {
+      "path": "plugin-catalog-entry.example.json",
+      "sha256": "74d46ab1a87f045f50a8e3f4e29025aaae4ec82d0326df3aa2413dc1870d35f8"
+    },
+    {
+      "path": "reconcile.go",
+      "sha256": "6f81cb5fd89ace8c2fdccfd37ffd5c591853981fa26053f7ae0cc1db796a5843"
+    },
+    {
+      "path": "runtime.go",
+      "sha256": "030c7e1423602eb50430f42b1e3fa13433d471fed84cd5bb0f22419b7eca6e37"
+    },
+    {
+      "path": "runtime_test.go",
+      "sha256": "ef3d830354546e53a24c3884a512db1146d5662e720f0036afa732aa2a4023e3"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "689cc5bca214bb2507802dc846eb098308d346ebfe5b694ac3c9493396aebe0f"
+    }
+  ],
+  "third_party_terms": "Preserved in original license/NOTICE files; schemas/models/generated bindings keep their original license",
+  "sdk": "Maintainer confirmed ThingsPanel ownership and Apache-2.0 decision; pinned v1.1.0 archive metadata is not rewritten",
+  "source_baseline": "432df3714ec7e8718b458be5a1629ce65c58633a",
+  "source_path": "connectors/ble-adv"
+}
